@@ -1,32 +1,35 @@
 <!doctype html>
-<html lang="es-PE">
+<html lang="en-US">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>inmoNode | Vende lotes en campo, aunque no haya señal</title>
-  <meta name="description" content="inmoNode registra prospectos y separaciones de lotes sin internet, lee vouchers con OCR en segundos y sincroniza todo con tu oficina al recuperar conexión.">
-  <meta name="keywords" content="inmoNode, venta de lotes, CRM inmobiliario, modo offline, OCR vouchers, separación de lotes, Perú">
+  <title>InmoNode | Manage land sales in the field, even offline</title>
+  <meta name="description" content="InmoNode records leads and plot reservations offline, reads payment receipts with OCR, and syncs records when a connection returns.">
+  <meta name="keywords" content="InmoNode, land sales, real estate CRM, offline sales, OCR payment receipts, plot reservations, Peru">
   <meta name="author" content="NovaCorp">
   <meta name="theme-color" content="#0F161D">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/">
+  <link rel="alternate" hreflang="en-US" href="https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/">
+  <link rel="alternate" hreflang="es-419" href="https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/es.html">
+  <link rel="alternate" hreflang="x-default" href="https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/">
 
   <!-- Open Graph / redes sociales -->
   <meta property="og:type" content="website">
-  <meta property="og:locale" content="es_PE">
+  <meta property="og:locale" content="en_US">
   <meta property="og:site_name" content="inmoNode">
-  <meta property="og:title" content="inmoNode | Vende lotes en campo, aunque no haya señal">
-  <meta property="og:description" content="Registro offline de prospectos y separaciones, lectura de vouchers con OCR y sincronización automática con tu oficina.">
+  <meta property="og:title" content="InmoNode | Manage land sales in the field, even offline">
+  <meta property="og:description" content="Record leads and reservations offline, read receipts with OCR, and sync with your office when a connection returns.">
   <meta property="og:url" content="https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/">
   <meta property="og:image" content="https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="inmoNode: vende lotes en campo, aunque no haya señal">
+  <meta property="og:image:alt" content="InmoNode: Manage land sales in the field, even offline">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://1acc0238-2620-13981-novacorp-inmonode.github.io/InmoNode-Landing-Page/assets/og-image.png">
-  <meta name="twitter:title" content="inmoNode | Vende lotes en campo, aunque no haya señal">
-  <meta name="twitter:description" content="Registro offline de prospectos y separaciones, lectura de vouchers con OCR y sincronización automática con tu oficina.">
+  <meta name="twitter:title" content="InmoNode | Manage land sales in the field, even offline">
+  <meta name="twitter:description" content="Record leads and reservations offline, read receipts with OCR, and sync with your office when a connection returns.">
 
   <!-- Tipografía -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -38,11 +41,11 @@
   <script src="js/main.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="skip-link" href="#contenido">Skip to content</a>
 
   <header class="site-header">
     <div class="container site-header__inner">
-      <a class="logo" href="#inicio" aria-label="inmoNode, ir al inicio">
+      <a class="logo" href="#inicio" aria-label="InmoNode home">
         <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
           <path d="M4 32 24 22l20 10-20 10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
           <path d="M10 32 24 25l6.2 3.1-14 7z" fill="#4cc46a"/>
@@ -53,30 +56,33 @@
         <span class="logo__text">Inmo<span class="logo__accent">Node</span></span>
       </a>
 
-      <nav class="site-nav" id="site-nav" aria-label="Principal">
-        <ul class="site-nav__list" role="list">
-          <li><a href="#solucion">Solución</a></li>
-          <li><a href="#como-funciona">Cómo funciona</a></li>
-          <li><a href="#compradores">Compradores</a></li>
-          <li><a href="#planes">Planes</a></li>
-          <li><a href="#equipo">Equipo</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
-        <a class="btn btn--primary btn--lg site-nav__cta" href="#demo">Solicitar demo gratuita</a>
-      </nav>
-
-      <a class="btn btn--primary site-header__cta" href="#demo">Solicitar demo</a>
-
-      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Abrir menú">
+      <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open menu" data-open-label="Open menu" data-close-label="Close menu">
         <span class="nav-toggle__bar"></span>
         <span class="nav-toggle__bar"></span>
         <span class="nav-toggle__bar"></span>
       </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul class="site-nav__list" role="list">
+          <li><a href="#solucion">Features</a></li>
+          <li><a href="#como-funciona">How it works</a></li>
+          <li><a href="#compradores">Buyers</a></li>
+          <li><a href="#planes">Plans</a></li>
+          <li><a href="#equipo">Team</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary btn--lg site-nav__cta" href="#demo">View demo</a>
+      </nav>
+
+      <a class="btn btn--primary site-header__cta" href="#demo">View demo</a>
+
+      <a class="language-link" href="es.html" lang="es-419" hreflang="es-419">Español</a>
+
     </div>
     <div class="scroll-progress" aria-hidden="true"></div>
   </header>
 
-  <main id="contenido">
+  <main id="contenido" tabindex="-1">
     <!-- ===== Hero ===== -->
     <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="hero__bg" aria-hidden="true"></div>
@@ -89,23 +95,23 @@
         <div class="hero__copy">
           <span class="hero__badge">
             <span class="hero__badge-dot"></span>
-            App offline + OCR para venta de lotes
+            Offline app with receipt scanning for land sales
           </span>
 
           <h1 class="hero__title" id="hero-title">
-            Vende lotes en campo, <span class="hero__title-accent">aunque no haya señal</span>
+            Manage land sales in the field, <span class="hero__title-accent">even offline</span>
           </h1>
 
           <p class="hero__lead">
-            inmoNode registra prospectos y separaciones sin internet, lee tus vouchers con OCR en segundos y sincroniza todo con tu oficina al recuperar conexión.
+            Record leads and plot reservations offline, scan payment receipts with OCR, and sync your records when a connection returns.
           </p>
 
           <div class="hero__actions">
-            <a class="btn btn--primary btn--lg" href="#demo">Solicitar demo gratuita</a>
-            <a class="link-arrow" href="#compradores">¿Buscas un lote? Ver proyectos</a>
+            <a class="btn btn--primary btn--lg" href="#demo">View demo</a>
+            <a class="link-arrow" href="#compradores">Looking for a plot? See buyer tools</a>
           </div>
 
-          <p class="hero__note">Piloto gratuito en tu proyecto de lotización.</p>
+          <p class="hero__note">An academic project by NovaCorp.</p>
         </div>
 
         <!-- Mockup de la app -->
@@ -114,12 +120,12 @@
             <div class="phone__screen">
               <div class="app-bar">
                 <span class="app-bar__time">10:42</span>
-                <span class="chip chip--offline"><span class="chip__dot"></span>Sin conexión</span>
+                <span class="chip chip--offline"><span class="chip__dot"></span>Offline</span>
               </div>
 
               <div class="app-head">
-                <p class="app-head__label">Proyecto</p>
-                <p class="app-head__title">Las Lomas · Etapa 2</p>
+                <p class="app-head__label">Project</p>
+                <p class="app-head__title">Las Lomas · Phase 2</p>
               </div>
 
               <div class="voucher">
@@ -132,26 +138,26 @@
                     <span></span><span></span><span></span><span></span>
                   </div>
                 </div>
-                <p class="voucher__title">Voucher leído con OCR</p>
+                <p class="voucher__title">Receipt scanned with OCR</p>
                 <dl class="voucher__fields">
-                  <div><dt>Monto</dt><dd>S/ 1,500.00</dd></div>
-                  <div><dt>Fecha</dt><dd>08/10/2026</dd></div>
-                  <div><dt>N° operación</dt><dd>004812736</dd></div>
+                  <div><dt>Amount</dt><dd>S/ 1,500.00</dd></div>
+                  <div><dt>Date</dt><dd>08/10/2026</dd></div>
+                  <div><dt>Transaction number</dt><dd>004812736</dd></div>
                 </dl>
               </div>
 
               <div class="app-lot">
                 <span class="app-lot__id">B-14</span>
                 <div>
-                  <strong>Lote 14 · Mz. B</strong>
-                  <span>120 m² · Registrado</span>
+                  <strong>Plot 14 · Block B</strong>
+                  <span>120 m² · Recorded</span>
                 </div>
-                <span class="chip chip--ok">Separado</span>
+                <span class="chip chip--ok">Reserved</span>
               </div>
 
               <div class="app-sync">
                 <span class="app-sync__icon">↻</span>
-                3 registros pendientes de sincronizar
+                3 records waiting to sync
               </div>
             </div>
           </div>
@@ -159,16 +165,16 @@
           <div class="float-card float-card--top">
             <span class="float-card__icon">✓</span>
             <div>
-              <strong>Lote B-14 separado</strong>
-              <span>Guardado en el dispositivo</span>
+              <strong>Plot B-14 reserved</strong>
+              <span>Saved on the device</span>
             </div>
           </div>
 
           <div class="float-card float-card--bottom">
             <span class="float-card__icon float-card__icon--alt">⟳</span>
             <div>
-              <strong>Sincronización automática</strong>
-              <span>Al volver la señal</span>
+              <strong>Automatic sync</strong>
+              <span>When a connection returns</span>
             </div>
           </div>
         </div>
@@ -176,24 +182,24 @@
     </section>
 
     <!-- ===== Franja de datos ===== -->
-    <section class="stats section--dark" aria-label="inmoNode en cifras">
+    <section class="stats section--dark" aria-label="InmoNode at a glance">
       <div class="container">
         <ul class="stats__grid" role="list">
           <li class="stat reveal">
-            <p class="stat__value"><span data-count="100">100</span>%</p>
-            <p class="stat__label">operativo sin internet en el terreno</p>
+            <p class="stat__value stat__value--word">Offline</p>
+            <p class="stat__label">record leads and plot reservations in the field</p>
           </li>
           <li class="stat reveal">
-            <p class="stat__value"><span data-count="3">3</span> datos</p>
-            <p class="stat__label">leídos del voucher por OCR: monto, fecha y N° de operación</p>
+            <p class="stat__value"><span data-count="3">3</span> fields</p>
+            <p class="stat__label">read from a receipt: amount, date, and transaction number</p>
           </li>
           <li class="stat reveal">
             <p class="stat__value">−<span data-count="80">80</span>%</p>
-            <p class="stat__label">de papel en el ciclo de venta <span class="stat__tag">Meta año 1</span></p>
+            <p class="stat__label">physical documents per reservation <span class="stat__tag">Year-one target</span></p>
           </li>
           <li class="stat reveal">
             <p class="stat__value"><span data-count="0">0</span></p>
-            <p class="stat__label">vouchers perdidos en auditorías <span class="stat__tag">Meta</span></p>
+            <p class="stat__label">missing receipts in audits <span class="stat__tag">Target</span></p>
           </li>
         </ul>
       </div>
@@ -203,44 +209,39 @@
     <section class="section section--alt section--sheet problem" id="problema" aria-labelledby="problem-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">El problema</span>
-          <h2 id="problem-title">Vender lotes en campo todavía depende del papel</h2>
-          <p class="lead">En los proyectos alejados de la ciudad no hay señal. La información viaja en recibos a mano, fotos por WhatsApp y vouchers que se borran.</p>
+          <span class="eyebrow">The problem</span>
+          <h2 id="problem-title">Land sales in the field still rely on paper</h2>
+          <p class="lead">Some developments outside the city have unreliable coverage. Agents rely on handwritten receipts, WhatsApp photos, and receipts that may fade.</p>
         </div>
 
         <ul class="problem__grid" role="list">
           <li class="card problem-card reveal">
-            <span class="problem-card__num">01</span>
             <span class="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M2 8.5a15 15 0 0 1 20 0M5.5 12a10 10 0 0 1 13 0M9 15.5a5 5 0 0 1 6 0"/><circle cx="12" cy="19" r="1"/><path d="M3 3l18 18"/></svg>
             </span>
-            <h3>Sin señal en el terreno</h3>
-            <p>La disponibilidad de lotes se coordina por WhatsApp o de palabra, y los datos del cliente se anotan en papel para digitarlos después en la oficina.</p>
+            <h3>Unreliable coverage in the field</h3>
+            <p>Teams check plot availability by phone or WhatsApp and record buyer details on paper for someone to enter back at the office.</p>
           </li>
           <li class="card problem-card reveal">
-            <span class="problem-card__num">02</span>
             <span class="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M6 2h9l3 3v17l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 22z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
             </span>
-            <h3>Vouchers que se borran o se pierden</h3>
-            <p>El papel térmico se deteriora y el riesgo de extravío en el traslado llega hasta 20%. Luego, la oficina concilia cada pago a mano.</p>
+            <h3>Receipts can fade or go missing</h3>
+            <p>Thermal receipts can fade or go missing before reaching the office, where staff reconcile each payment by hand.</p>
           </li>
           <li class="card problem-card reveal">
-            <span class="problem-card__num">03</span>
             <span class="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>
             </span>
-            <h3>Compradores sin visibilidad</h3>
-            <p>Envían comprobantes por chat y llaman para pedir copias de su contrato. Sin transparencia crece el temor a la informalidad y la compra se frena.</p>
+            <h3>Buyers have limited visibility</h3>
+            <p>Buyers send receipts in chat and call for copies of their contracts. Uncertainty can slow the purchase.</p>
           </li>
         </ul>
 
-        <figure class="problem__quote reveal">
-          <blockquote>
-            <p>Hasta <strong>20% de la productividad administrativa</strong> de los equipos de venta se pierde por el papel y la doble digitación.</p>
-          </blockquote>
-          <figcaption>McKinsey &amp; Company, <cite>Automation in Real Estate</cite> (2021), citado en el informe del proyecto.</figcaption>
-        </figure>
+        <div class="problem__quote reveal">
+          <p>In the first discovery interview, a sales supervisor reported delays of <strong>2 to 4 days</strong> to formalize a reservation when buyer details were missing.</p>
+          <p><a class="link-arrow" href="https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Project-Report/blob/main/docs/Chapter-02.md#222-registro-de-entrevistas">Read the interview record</a></p>
+        </div>
       </div>
     </section>
 
@@ -248,9 +249,9 @@
     <section class="section features" id="solucion" aria-labelledby="features-title">
       <div class="container">
         <div class="section-head section-head--center reveal">
-          <span class="eyebrow">La solución</span>
-          <h2 id="features-title">Una sola plataforma, del terreno a la oficina</h2>
-          <p class="lead">inmoNode une una app móvil que funciona sin internet con un portal web para tu equipo y tus compradores.</p>
+          <span class="eyebrow">The solution</span>
+          <h2 id="features-title">One platform, from the field to the office</h2>
+          <p class="lead">InmoNode combines an offline mobile app with a web portal for your team and buyers.</p>
         </div>
 
         <ul class="features__grid" role="list">
@@ -258,17 +259,17 @@
             <span class="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M10 18h4"/><path d="M9 8.5l2 2 4-4"/></svg>
             </span>
-            <h3>Modo offline con base local</h3>
-            <p>Registra prospectos, consulta el plano y separa lotes sin señal. Todo se guarda en el dispositivo y nada se pierde.</p>
+            <h3>Offline mode with local storage</h3>
+            <p>Record leads, view the site plan, and reserve plots without a signal. Records stay on the device until they sync.</p>
             <div class="feature__demo offline-demo" aria-hidden="true">
-              <span class="chip chip--offline"><span class="chip__dot"></span>Sin conexión</span>
+              <span class="chip chip--offline"><span class="chip__dot"></span>Offline</span>
               <span class="offline-demo__arrow">→</span>
-              <span class="chip chip--ok">✓ Guardado en el dispositivo</span>
+              <span class="chip chip--ok">✓ Saved on the device</span>
             </div>
             <ul class="feature__tags" role="list">
-              <li>Catálogo de lotes</li>
-              <li>Plano del proyecto</li>
-              <li>Separación in situ</li>
+              <li>Plot catalog</li>
+              <li>Site plan</li>
+              <li>On-site reservation</li>
             </ul>
           </li>
 
@@ -276,12 +277,12 @@
             <span class="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 9h10M7 12h10M7 15h6"/></svg>
             </span>
-            <h3>Vouchers leídos con OCR</h3>
-            <p>Toma una foto y inmoNode extrae los datos del pago. Si algo sale mal, lo corriges en un toque.</p>
+            <h3>Payment receipts scanned with OCR</h3>
+            <p>Take a photo to extract payment details. Review the fields and correct them when needed.</p>
             <dl class="feature__demo ocr-demo" aria-hidden="true">
-              <div><dt>Monto</dt><dd>S/ 1,500.00</dd></div>
-              <div><dt>Fecha</dt><dd>08/10/2026</dd></div>
-              <div><dt>N° operación</dt><dd>004812736</dd></div>
+              <div><dt>Amount</dt><dd>S/ 1,500.00</dd></div>
+              <div><dt>Date</dt><dd>08/10/2026</dd></div>
+              <div><dt>Transaction number</dt><dd>004812736</dd></div>
             </dl>
           </li>
 
@@ -289,10 +290,10 @@
             <span class="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5M3 21v-5h5"/></svg>
             </span>
-            <h3>Sincronización automática</h3>
-            <p>Al volver la señal, los registros llegan solos a la oficina. Si otro agente ya vendió el lote, te avisamos.</p>
+            <h3>Automatic sync</h3>
+            <p>Records sync with the office when you reconnect. The app flags conflicts if another agent has already sold the plot.</p>
             <div class="feature__demo sync-demo" aria-hidden="true">
-              <div class="sync-demo__labels"><span>Sincronizando</span><span>3 de 3</span></div>
+              <div class="sync-demo__labels"><span>Syncing</span><span>3 of 3</span></div>
               <div class="sync-demo__bar"><span></span></div>
             </div>
           </li>
@@ -301,15 +302,26 @@
             <span class="icon-tile" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M4 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M12 10v6M9 13l3 3 3-3"/></svg>
             </span>
-            <h3>Repositorio digital centralizado</h3>
-            <p>Contratos, vouchers y estados de cuenta en un solo lugar seguro en la nube, listos para la conciliación y las auditorías.</p>
+            <h3>Central document repository</h3>
+            <p>Keep contracts, payment receipts, and statements together for reconciliation and audits.</p>
             <ul class="feature__demo docs-demo" role="list" aria-hidden="true">
-              <li><span class="docs-demo__ext">PDF</span>Contrato_B-14</li>
-              <li><span class="docs-demo__ext">JPG</span>Voucher_separación</li>
-              <li><span class="docs-demo__ext">PDF</span>Estado_de_cuenta</li>
+              <li><span class="docs-demo__ext">PDF</span>Contract_B-14</li>
+              <li><span class="docs-demo__ext">JPG</span>Reservation_receipt</li>
+              <li><span class="docs-demo__ext">PDF</span>Account_statement</li>
             </ul>
           </li>
         </ul>
+
+        <section class="landing-video product-video" aria-labelledby="product-video-heading">
+          <h3 id="product-video-heading">Meet InmoNode</h3>
+          <div class="landing-video__player" data-video-id="91RYdC3DCqs" data-video-title="Meet InmoNode">
+            <button class="landing-video__play" type="button" hidden>
+              <span class="landing-video__icon" aria-hidden="true">▶</span>
+              <span>Meet InmoNode</span>
+            </button>
+          </div>
+          <p class="landing-video__links"><a href="https://www.youtube.com/watch?v=91RYdC3DCqs">Watch About-the-Product on YouTube</a> · <a href="privacy.html#servicios">Video privacy</a></p>
+        </section>
       </div>
     </section>
 
@@ -317,9 +329,9 @@
     <section class="section section--dark section--sheet how" id="como-funciona" aria-labelledby="how-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Cómo funciona</span>
-          <h2 id="how-title">Del terreno a tu oficina en 3 pasos</h2>
-          <p class="lead">Sin papel, sin digitar dos veces y sin depender de la señal.</p>
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-title">From the field to your office in three steps</h2>
+          <p class="lead">Capture the details once, even without a signal.</p>
         </div>
 
         <div class="how__layout">
@@ -327,25 +339,25 @@
             <li class="step reveal" data-step="1">
               <span class="step__num" aria-hidden="true">1</span>
               <div class="step__body">
-                <span class="step__label">Paso 1</span>
-                <h3>Registra en campo, aunque no haya señal</h3>
-                <p>Abre el catálogo y el plano descargados, registra al prospecto y separa el lote. Todo queda guardado en el teléfono.</p>
+                <span class="step__label">Step 1</span>
+                <h3>Record details in the field, even offline</h3>
+                <p>Open the downloaded catalog and site plan, record the lead, and reserve the plot. The app saves the details on your phone.</p>
               </div>
             </li>
             <li class="step reveal" data-step="2">
               <span class="step__num" aria-hidden="true">2</span>
               <div class="step__body">
-                <span class="step__label">Paso 2</span>
-                <h3>Escanea el voucher</h3>
-                <p>Toma una foto del comprobante de separación. El OCR lee el monto, la fecha y el N° de operación; tú solo confirmas.</p>
+                <span class="step__label">Step 2</span>
+                <h3>Scan the payment receipt</h3>
+                <p>Take a photo of the reservation receipt. OCR reads the amount, date, and transaction number for you to review.</p>
               </div>
             </li>
             <li class="step reveal" data-step="3">
               <span class="step__num" aria-hidden="true">3</span>
               <div class="step__body">
-                <span class="step__label">Paso 3</span>
-                <h3>Se sincroniza con tu oficina</h3>
-                <p>Al recuperar la conexión, la separación y el voucher llegan solos al sistema central, listos para la conciliación.</p>
+                <span class="step__label">Step 3</span>
+                <h3>Sync with your office</h3>
+                <p>When a connection returns, the reservation and receipt sync to the central system for reconciliation.</p>
               </div>
             </li>
           </ol>
@@ -358,25 +370,25 @@
                 <div class="how-screen is-active" data-screen="1">
                   <div class="app-bar">
                     <span class="app-bar__time">10:42</span>
-                    <span class="chip chip--offline"><span class="chip__dot"></span>Sin conexión</span>
+                    <span class="chip chip--offline"><span class="chip__dot"></span>Offline</span>
                   </div>
-                  <p class="app-head__title">Nueva separación</p>
+                  <p class="app-head__title">New reservation</p>
                   <div class="form-mock">
-                    <div class="form-mock__field"><span>Cliente</span><strong>María T.</strong></div>
-                    <div class="form-mock__field"><span>Proyecto</span><strong>Las Lomas · Etapa 2</strong></div>
-                    <div class="form-mock__field"><span>Lote</span><strong>B-14 · 120 m²</strong></div>
-                    <div class="form-mock__field"><span>Separación</span><strong>S/ 1,500.00</strong></div>
+                    <div class="form-mock__field"><span>Buyer</span><strong>María T.</strong></div>
+                    <div class="form-mock__field"><span>Project</span><strong>Las Lomas · Phase 2</strong></div>
+                    <div class="form-mock__field"><span>Plot</span><strong>B-14 · 120 m²</strong></div>
+                    <div class="form-mock__field"><span>Reservation</span><strong>S/ 1,500.00</strong></div>
                   </div>
-                  <span class="form-mock__btn">Guardar sin conexión</span>
-                  <p class="how-screen__foot">✓ Guardado en el dispositivo</p>
+                  <span class="form-mock__btn">Save offline</span>
+                  <p class="how-screen__foot">✓ Saved on the device</p>
                 </div>
 
                 <div class="how-screen" data-screen="2">
                   <div class="app-bar">
                     <span class="app-bar__time">10:44</span>
-                    <span class="chip chip--offline"><span class="chip__dot"></span>Sin conexión</span>
+                    <span class="chip chip--offline"><span class="chip__dot"></span>Offline</span>
                   </div>
-                  <p class="app-head__title">Escanear voucher</p>
+                  <p class="app-head__title">Scan receipt</p>
                   <div class="viewfinder">
                     <span class="voucher__corner voucher__corner--tl"></span>
                     <span class="voucher__corner voucher__corner--tr"></span>
@@ -388,27 +400,27 @@
                     <span class="viewfinder__line"></span>
                   </div>
                   <dl class="voucher__fields how-fields">
-                    <div><dt>Monto</dt><dd>S/ 1,500.00</dd></div>
-                    <div><dt>Fecha</dt><dd>08/10/2026</dd></div>
-                    <div><dt>N° operación</dt><dd>004812736</dd></div>
+                    <div><dt>Amount</dt><dd>S/ 1,500.00</dd></div>
+                    <div><dt>Date</dt><dd>08/10/2026</dd></div>
+                    <div><dt>Transaction number</dt><dd>004812736</dd></div>
                   </dl>
-                  <span class="form-mock__btn">Confirmar datos</span>
+                  <span class="form-mock__btn">Confirm details</span>
                 </div>
 
                 <div class="how-screen" data-screen="3">
                   <div class="app-bar">
                     <span class="app-bar__time">12:15</span>
-                    <span class="chip chip--ok"><span class="chip__dot"></span>En línea</span>
+                    <span class="chip chip--ok"><span class="chip__dot"></span>Online</span>
                   </div>
                   <div class="synced">
                     <span class="synced__check">✓</span>
-                    <p class="synced__title">Sincronizado</p>
-                    <p class="synced__sub">Enviado a la oficina central</p>
+                    <p class="synced__title">Synced</p>
+                    <p class="synced__sub">Sent to the central office</p>
                   </div>
                   <ul class="synced__list" role="list">
-                    <li><span>Separación lote B-14</span><b>✓</b></li>
-                    <li><span>Voucher S/ 1,500.00</span><b>✓</b></li>
-                    <li><span>Prospecto María T.</span><b>✓</b></li>
+                    <li><span>Plot B-14 reservation</span><b>✓</b></li>
+                    <li><span>S/ 1,500.00 receipt</span><b>✓</b></li>
+                    <li><span>Lead: María T.</span><b>✓</b></li>
                   </ul>
                 </div>
 
@@ -423,36 +435,36 @@
     <section class="section section--alt section--sheet segments" id="para-quien" aria-labelledby="segments-title">
       <div class="container">
         <div class="section-head section-head--center reveal">
-          <span class="eyebrow">Para quién</span>
-          <h2 id="segments-title">Pensado para quien vende y para quien compra</h2>
-          <p class="lead">Una app de campo para tu equipo comercial y un portal web de autoservicio para tus compradores.</p>
+          <span class="eyebrow">Who it is for</span>
+          <h2 id="segments-title">For sales teams and buyers</h2>
+          <p class="lead">An app for field sales and a self-service web portal for buyers.</p>
         </div>
 
         <div class="segments__grid">
           <article class="segment segment--agents reveal" aria-labelledby="agents-title">
-            <span class="segment__tag">App móvil · Inmobiliarias y agentes</span>
-            <h3 id="agents-title">Vende más rápido, sin papeleo</h3>
-            <p class="segment__intro">Para agentes comerciales que trabajan en proyectos alejados, con poca o ninguna señal.</p>
+            <span class="segment__tag">Mobile app · Real estate agencies and agents</span>
+            <h3 id="agents-title">Record sales in the field without paperwork</h3>
+            <p class="segment__intro">For agents working on developments with little or no coverage.</p>
             <ul class="check-list" role="list">
-              <li>Catálogo y plano del proyecto disponibles sin internet</li>
-              <li>Registro de prospectos y separación del lote en el terreno</li>
-              <li>Foto del voucher con lectura automática por OCR</li>
-              <li>Aviso si otro agente ya vendió el lote, para reubicar al cliente</li>
+              <li>Browse the catalog and site plan offline</li>
+              <li>Record leads and reserve plots on site</li>
+              <li>Scan payment receipts and review extracted details</li>
+              <li>Get a conflict alert when another agent has sold the plot</li>
             </ul>
-            <a class="btn btn--primary btn--lg segment__cta" href="#demo">Solicitar demo gratuita</a>
+            <a class="btn btn--primary btn--lg segment__cta" href="#demo">View demo</a>
           </article>
 
           <article class="segment segment--buyers reveal" id="compradores" aria-labelledby="buyers-title">
-            <span class="segment__tag">Portal web · Compradores e inversionistas</span>
-            <h3 id="buyers-title">Compra tu lote con total transparencia</h3>
-            <p class="segment__intro">Para familias, profesionales e inversionistas que quieren seguir su compra sin depender de llamadas ni chats.</p>
+            <span class="segment__tag">Web portal · Buyers and investors</span>
+            <h3 id="buyers-title">Follow your land purchase in one place</h3>
+            <p class="segment__intro">For families, professionals, and investors who want to follow their purchase without relying on calls or chats.</p>
             <ul class="check-list" role="list">
-              <li>Explora proyectos por ubicación, dimensiones y precio</li>
-              <li>Simula tu financiamiento y descarga la cotización en PDF</li>
-              <li>Revisa tu contrato digital antes de firmar</li>
-              <li>Consulta tu estado de cuenta y recibe alertas de tus cuotas</li>
+              <li>Explore developments by location, plot size, and price</li>
+              <li>Estimate financing and download your quote as a PDF</li>
+              <li>Review your digital contract before signing</li>
+              <li>Check your statement and upcoming installments</li>
             </ul>
-            <a class="btn btn--ghost btn--lg segment__cta" href="#demo">Avísame cuando abra el portal</a>
+            <a class="btn btn--ghost btn--lg segment__cta" href="https://inmonode-swart.vercel.app/">Open the buyer portal</a>
           </article>
         </div>
       </div>
@@ -462,52 +474,52 @@
     <section class="section compare" id="comparativa" aria-labelledby="compare-title">
       <div class="container">
         <div class="section-head section-head--center reveal">
-          <span class="eyebrow">Por qué inmoNode</span>
-          <h2 id="compare-title">Hecho para el terreno, no solo para la oficina</h2>
-          <p class="lead">Los CRM tradicionales asumen conexión permanente y trabajo de escritorio. inmoNode parte del trabajo en campo.</p>
+          <span class="eyebrow">Why InmoNode</span>
+          <h2 id="compare-title">Built for work in the field</h2>
+          <p class="lead">InmoNode starts with the steps sales agents need to complete on site.</p>
         </div>
 
         <div class="compare__wrap reveal">
           <table class="compare__table">
-            <caption class="visually-hidden">Comparación entre inmoNode y un CRM inmobiliario tradicional</caption>
+            <caption class="visually-hidden">Comparison of InmoNode and a traditional real estate CRM</caption>
             <thead>
               <tr>
-                <th scope="col"><span class="visually-hidden">Característica</span></th>
+                <th scope="col"><span class="visually-hidden">Feature</span></th>
                 <th scope="col" class="compare__brand">inmoNode</th>
-                <th scope="col">CRM tradicional</th>
+                <th scope="col">Traditional CRM</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <th scope="row">Trabajo en el terreno sin internet</th>
-                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Modo offline con base local</td>
-                <td data-label="CRM tradicional"><span class="mark mark--no" aria-hidden="true">✕</span>Depende de la conexión</td>
+                <th scope="row">Working offline in the field</th>
+                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Offline mode with local storage</td>
+                <td data-label="Traditional CRM"><span class="mark mark--no" aria-hidden="true">✕</span>Requires a connection</td>
               </tr>
               <tr>
-                <th scope="row">Registro de vouchers de pago</th>
-                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Lectura automática con OCR</td>
-                <td data-label="CRM tradicional"><span class="mark mark--no" aria-hidden="true">✕</span>Transcripción manual</td>
+                <th scope="row">Recording payment receipts</th>
+                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Receipt scanning with OCR</td>
+                <td data-label="Traditional CRM"><span class="mark mark--no" aria-hidden="true">✕</span>Manual data entry</td>
               </tr>
               <tr>
-                <th scope="row">Venta de lotes</th>
-                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Planos, manzanas y separaciones de fábrica</td>
-                <td data-label="CRM tradicional"><span class="mark mark--partial" aria-hidden="true">~</span>Requiere personalización</td>
+                <th scope="row">Land sales</th>
+                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Site plans, blocks, and plot reservations included</td>
+                <td data-label="Traditional CRM"><span class="mark mark--partial" aria-hidden="true">~</span>Requires customization</td>
               </tr>
               <tr>
-                <th scope="row">Disponibilidad entre agentes</th>
-                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Sincronización con aviso de conflictos</td>
-                <td data-label="CRM tradicional"><span class="mark mark--no" aria-hidden="true">✕</span>Grupos de WhatsApp y avisos verbales</td>
+                <th scope="row">Availability across agents</th>
+                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Sync with conflict alerts</td>
+                <td data-label="Traditional CRM"><span class="mark mark--no" aria-hidden="true">✕</span>WhatsApp groups and verbal updates</td>
               </tr>
               <tr>
-                <th scope="row">Costo para promotoras emergentes</th>
-                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Suscripción según tu número de agentes</td>
-                <td data-label="CRM tradicional"><span class="mark mark--partial" aria-hidden="true">~</span>Pensado para grandes carteras</td>
+                <th scope="row">Cost for small developers</th>
+                <td data-label="inmoNode"><span class="mark mark--yes" aria-hidden="true">✓</span>Subscription based on agent count</td>
+                <td data-label="Traditional CRM"><span class="mark mark--partial" aria-hidden="true">~</span>Designed for larger portfolios</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <p class="compare__note">Comparación basada en el análisis competitivo del informe del proyecto.</p>
+        <p class="compare__note">See the project report for the competitive analysis.</p>
       </div>
     </section>
 
@@ -515,33 +527,33 @@
     <section class="section section--dark section--sheet insights" id="investigacion" aria-labelledby="insights-title">
       <div class="container">
         <div class="section-head reveal">
-          <span class="eyebrow">Lo que escuchamos</span>
-          <h2 id="insights-title">Hablamos con agentes y compradores antes de diseñar</h2>
-          <p class="lead">Estos hallazgos salen de nuestras entrevistas a agentes comerciales de campo y a compradores e inversionistas.</p>
+          <span class="eyebrow">What we heard</span>
+          <h2 id="insights-title">We spoke with agents and buyers before designing</h2>
+          <p class="lead">These findings come from interviews with field sales agents, buyers, and investors.</p>
         </div>
 
         <ul class="insights__grid" role="list">
           <li class="insight reveal">
-            <span class="insight__tag">Agentes de campo</span>
-            <h3>La señal falla justo donde se cierra la venta</h3>
-            <p>Los agentes emiten recibos provisionales a mano y coordinan la disponibilidad por WhatsApp. Después, la oficina concilia cada pago manualmente.</p>
-            <p class="insight__answer">Modo offline y sincronización automática</p>
+            <span class="insight__tag">Field agents</span>
+            <h3>Network coverage can fail at the point of sale</h3>
+            <p>Agents write temporary receipts by hand and check availability on WhatsApp. The office later reconciles payments manually.</p>
+            <p class="insight__answer">Offline mode with automatic sync</p>
           </li>
           <li class="insight reveal">
-            <span class="insight__tag">Agentes de campo</span>
-            <h3>Los datos se pierden entre el terreno y la oficina</h3>
-            <p>Sin un flujo estándar, a los asesores nuevos se les pasan fotos del DNI, el estado civil o cambios en el financiamiento, y la reserva formal se retrasa.</p>
-            <p class="insight__answer">Expediente digital desde el terreno</p>
+            <span class="insight__tag">Field agents</span>
+            <h3>Details can get lost between the field and the office</h3>
+            <p>Without a standard process, agents can miss ID photos, marital status, or financing changes. That delays the formal reservation.</p>
+            <p class="insight__answer">A digital record from the field</p>
           </li>
           <li class="insight reveal">
-            <span class="insight__tag insight__tag--buyers">Compradores</span>
-            <h3>La confianza se gana con transparencia</h3>
-            <p>Temen que sus comprobantes se pierdan en el chat o que el asesor cambie de número, y llaman una y otra vez para pedir copias de su contrato.</p>
-            <p class="insight__answer">Portal con contratos, pagos y alertas</p>
+            <span class="insight__tag insight__tag--buyers">Buyers</span>
+            <h3>Buyers want to see where their purchase stands</h3>
+            <p>Buyers worry that receipts might get lost in chat or that an agent might change numbers. They call repeatedly for copies of their contracts.</p>
+            <p class="insight__answer">One portal for contracts and payments</p>
           </li>
         </ul>
 
-        <p class="insights__note">Hallazgos resumidos del análisis de entrevistas del informe del proyecto (2026).</p>
+        <p class="insights__note">Summary of the interview findings in the 2026 project report.</p>
       </div>
     </section>
 
@@ -549,59 +561,59 @@
     <section class="section section--alt section--sheet pricing" id="planes" aria-labelledby="pricing-title">
       <div class="container">
         <div class="section-head section-head--center reveal">
-          <span class="eyebrow">Planes</span>
-          <h2 id="pricing-title">Un plan para cada etapa de tu inmobiliaria</h2>
-          <p class="lead">Suscripción según tu número de agentes y el volumen de vouchers que procesas. Te armamos una cotización a tu medida.</p>
+          <span class="eyebrow">Plans</span>
+          <h2 id="pricing-title">Proposed plans for real estate agencies</h2>
+          <p class="lead">Plans vary by number of agents and receipt volume. These examples illustrate the project's business model.</p>
         </div>
 
         <ul class="pricing__grid" role="list">
           <li class="plan reveal">
-            <h3 class="plan__name">Inicial</h3>
-            <p class="plan__for">Un proyecto y un equipo comercial pequeño.</p>
-            <p class="plan__price">A cotizar <span>según agentes y volumen OCR</span></p>
+            <h3 class="plan__name">Starter</h3>
+            <p class="plan__for">One development and a small sales team.</p>
+            <p class="plan__price">Quote-based <span>by agent count and receipt volume</span></p>
             <ul class="check-list" role="list">
-              <li>App offline con catálogo y plano</li>
-              <li>Registro de prospectos y separaciones</li>
-              <li>Lectura OCR de vouchers</li>
-              <li>Repositorio digital de documentos</li>
+              <li>Offline app with catalog and site plan</li>
+              <li>Lead and reservation records</li>
+              <li>OCR receipt scanning</li>
+              <li>Digital document repository</li>
             </ul>
-            <a class="btn btn--ghost plan__cta" href="#demo">Cotizar plan Inicial</a>
+            <a class="btn btn--ghost plan__cta" href="#demo">View the workflow demo</a>
           </li>
 
           <li class="plan plan--featured reveal">
-            <span class="plan__badge">Recomendado</span>
-            <h3 class="plan__name">Profesional</h3>
-            <p class="plan__for">Varios proyectos y equipos en crecimiento.</p>
-            <p class="plan__price">A cotizar <span>según agentes y volumen OCR</span></p>
+            <span class="plan__badge">Recommended</span>
+            <h3 class="plan__name">Professional</h3>
+            <p class="plan__for">Multiple developments and growing teams.</p>
+            <p class="plan__price">Quote-based <span>by agent count and receipt volume</span></p>
             <ul class="check-list" role="list">
-              <li>Todo lo del plan Inicial</li>
-              <li>Mayor volumen de lectura OCR</li>
-              <li>Aviso de conflictos de disponibilidad</li>
-              <li>Portal web para tus compradores</li>
+              <li>Everything in Starter</li>
+              <li>Higher receipt scanning volume</li>
+              <li>Plot availability conflict alerts</li>
+              <li>Buyer web portal</li>
             </ul>
-            <a class="btn btn--primary plan__cta" href="#demo">Cotizar plan Profesional</a>
+            <a class="btn btn--primary plan__cta" href="#demo">View the workflow demo</a>
           </li>
 
           <li class="plan reveal">
-            <h3 class="plan__name">Empresa</h3>
-            <p class="plan__for">Varias sedes, etapas y alto volumen de vouchers.</p>
-            <p class="plan__price">A cotizar <span>según agentes y volumen OCR</span></p>
+            <h3 class="plan__name">Enterprise</h3>
+            <p class="plan__for">Multiple locations and phases, with a high volume of receipts.</p>
+            <p class="plan__price">Quote-based <span>by agent count and receipt volume</span></p>
             <ul class="check-list" role="list">
-              <li>Todo lo del plan Profesional</li>
-              <li>Volumen de OCR a medida</li>
-              <li>Convive con tu sistema contable actual</li>
-              <li>Capacitación práctica para tu equipo</li>
+              <li>Everything in Professional</li>
+              <li>Custom receipt scanning volume</li>
+              <li>Works alongside your existing accounting system</li>
+              <li>Practical training for your team</li>
             </ul>
-            <a class="btn btn--ghost plan__cta" href="#demo">Cotizar plan Empresa</a>
+            <a class="btn btn--ghost plan__cta" href="#demo">View the workflow demo</a>
           </li>
         </ul>
 
         <div class="pilot reveal">
           <div>
-            <p class="pilot__title">¿Prefieres probarlo primero?</p>
-            <p class="pilot__text">Hacemos un piloto gratuito en tu proyecto de lotización para que tu equipo registre ventas reales sin conexión.</p>
+            <p class="pilot__title">Want to see how it works?</p>
+            <p class="pilot__text">The proposed pilot would test offline reservations with a real estate agency.</p>
           </div>
-          <a class="link-arrow" href="#demo">Solicitar piloto gratuito</a>
+          <a class="link-arrow" href="#demo">View the workflow demo</a>
         </div>
       </div>
     </section>
@@ -610,43 +622,54 @@
     <section class="section team" id="equipo" aria-labelledby="team-title">
       <div class="container">
         <div class="section-head section-head--center reveal">
-          <span class="eyebrow">Nuestro equipo</span>
-          <h2 id="team-title">Somos NovaCorp</h2>
-          <p class="lead">Cinco estudiantes de Ingeniería de Software de la UPC que construyen inmoNode para modernizar la venta de lotes.</p>
+          <span class="eyebrow">Our team</span>
+          <h2 id="team-title">We are NovaCorp</h2>
+          <p class="lead">Five software engineering students at UPC are building InmoNode to improve how lots are sold.</p>
         </div>
 
         <ul class="team__grid" role="list">
           <li class="member reveal">
-            <img class="member__photo" src="assets/img/team/becker.jpg" alt="Foto de Becker Caisahuana" width="240" height="240" loading="lazy">
+            <img class="member__photo" src="assets/img/team/becker.jpg" alt="Photo of Becker Caisahuana" width="240" height="240" loading="lazy">
             <h3 class="member__name">Becker Caisahuana</h3>
-            <p class="member__role">Datos y persistencia</p>
-            <p class="member__bio">Diseña el modelo de datos y apoya los servicios internos para que cada registro se guarde de forma segura.</p>
+            <p class="member__role">Data and storage</p>
+            <p class="member__bio">Designs the data model and helps build the services that store project records.</p>
           </li>
           <li class="member reveal">
-            <img class="member__photo" src="assets/img/team/mia.jpg" alt="Foto de Mía Capillo" width="240" height="240" loading="lazy">
+            <img class="member__photo" src="assets/img/team/mia.jpg" alt="Photo of Mía Capillo" width="240" height="240" loading="lazy">
             <h3 class="member__name">Mía Capillo</h3>
-            <p class="member__role">Diseño UX/UI y accesibilidad</p>
-            <p class="member__bio">Crea la experiencia visual para que la plataforma sea intuitiva, atractiva e inclusiva.</p>
+            <p class="member__role">UX/UI design and accessibility</p>
+            <p class="member__bio">Designs the interface and considers how people with different needs use it.</p>
           </li>
           <li class="member reveal">
-            <img class="member__photo" src="assets/img/team/andy.jpg" alt="Foto de Andy Nuñez" width="240" height="240" loading="lazy">
+            <img class="member__photo" src="assets/img/team/andy.jpg" alt="Photo of Andy Nuñez" width="240" height="240" loading="lazy">
             <h3 class="member__name">Andy Nuñez</h3>
-            <p class="member__role">Desarrollo frontend</p>
-            <p class="member__bio">Convierte los diseños en componentes funcionales y fluidos conectados con los servicios.</p>
+            <p class="member__role">Frontend development</p>
+            <p class="member__bio">Turns designs into working interfaces connected to the project's services.</p>
           </li>
           <li class="member reveal">
-            <img class="member__photo" src="assets/img/team/breithner.jpg" alt="Foto de Breithner Perez" width="240" height="240" loading="lazy">
+            <img class="member__photo" src="assets/img/team/breithner.jpg" alt="Photo of Breithner Perez" width="240" height="240" loading="lazy">
             <h3 class="member__name">Breithner Perez</h3>
-            <p class="member__role">Calidad y despliegue</p>
-            <p class="member__bio">Cuida las convenciones del código, el control de versiones y la publicación de la aplicación.</p>
+            <p class="member__role">Quality and deployment</p>
+            <p class="member__bio">Works on code conventions, version control, and releases.</p>
           </li>
           <li class="member reveal">
-            <img class="member__photo" src="assets/img/team/angel.jpg" alt="Foto de Angel Rocca" width="240" height="240" loading="lazy">
+            <img class="member__photo" src="assets/img/team/angel.jpg" alt="Photo of Angel Rocca" width="240" height="240" loading="lazy">
             <h3 class="member__name">Angel Rocca</h3>
-            <p class="member__role">Arquitectura y OCR</p>
-            <p class="member__bio">Define la arquitectura del sistema y lidera la integración del OCR para validar vouchers.</p>
+            <p class="member__role">Architecture and OCR</p>
+            <p class="member__bio">Designs the system architecture and leads the integration that extracts receipt details with OCR.</p>
           </li>
         </ul>
+
+        <section class="landing-video team-video" aria-labelledby="team-video-heading">
+          <h3 id="team-video-heading">Meet the NovaCorp team</h3>
+          <div class="landing-video__player" data-video-id="PrGwxDg-5yI" data-video-title="Meet the NovaCorp team">
+            <button class="landing-video__play" type="button" hidden>
+              <span class="landing-video__icon" aria-hidden="true">▶</span>
+              <span>Meet the NovaCorp team</span>
+            </button>
+          </div>
+          <p class="landing-video__links"><a href="https://www.youtube.com/watch?v=PrGwxDg-5yI">Watch About-the-Team on YouTube</a> · <a href="privacy.html#servicios">Video privacy</a></p>
+        </section>
       </div>
     </section>
 
@@ -654,40 +677,40 @@
     <section class="section section--alt faq" id="faq" aria-labelledby="faq-title">
       <div class="container faq__layout">
         <div class="faq__intro reveal">
-          <span class="eyebrow">Preguntas frecuentes</span>
-          <h2 id="faq-title">Lo que suelen preguntarnos</h2>
-          <p class="lead">¿No encuentras tu respuesta? Escríbenos y te la resolvemos en la demo.</p>
-          <a class="link-arrow" href="#demo">Hablar con el equipo</a>
+          <span class="eyebrow">Frequently asked questions</span>
+          <h2 id="faq-title">Common questions about InmoNode</h2>
+          <p class="lead">Learn about offline mode, payment receipts, and buyer access.</p>
+          <a class="link-arrow" href="#demo">Try the form</a>
         </div>
 
         <div class="faq__list reveal">
           <details class="faq-item" name="faq" open>
-            <summary>¿La app funciona realmente sin internet?</summary>
-            <p>Sí. Al iniciar sesión descargas el catálogo de lotes y el plano del proyecto. Desde ahí registras prospectos, separaciones y vouchers sin señal; todo se guarda en una base local del teléfono.</p>
+            <summary>Does the app work without internet access?</summary>
+            <p>Yes. After signing in and downloading the catalog and site plan, you can record leads, reservations, and receipts offline. Records stay in local storage until they sync.</p>
           </details>
           <details class="faq-item" name="faq">
-            <summary>¿Qué pasa si el OCR lee mal un número?</summary>
-            <p>Antes de guardar ves los datos extraídos (monto, fecha y N° de operación) y puedes corregir cualquiera a mano. Siempre confirmas tú.</p>
+            <summary>What if OCR reads a number incorrectly?</summary>
+            <p>Review the amount, date, and transaction number before saving. You can correct any of these fields by hand.</p>
           </details>
           <details class="faq-item" name="faq">
-            <summary>¿Y si dos agentes separan el mismo lote sin conexión?</summary>
-            <p>Al sincronizar, inmoNode detecta el conflicto y avisa al agente para que reubique al cliente en otro lote disponible.</p>
+            <summary>What if two agents reserve the same plot offline?</summary>
+            <p>InmoNode detects the conflict when records sync and alerts the agent so they can find an available plot.</p>
           </details>
           <details class="faq-item" name="faq">
-            <summary>¿Tengo que dejar mi sistema contable actual?</summary>
-            <p>No. inmoNode funciona como complemento: digitaliza la venta en campo y los comprobantes, y convive con los sistemas que ya usas.</p>
+            <summary>Do I have to replace my accounting system?</summary>
+            <p>No. InmoNode records field sales and receipts and can be used alongside your existing accounting tools.</p>
           </details>
           <details class="faq-item" name="faq">
-            <summary>¿Dónde se guardan los documentos y vouchers?</summary>
-            <p>En un repositorio central en la nube de Amazon Web Services (región São Paulo, la más cercana al Perú), en almacenamiento privado y con respaldo diario de la base de datos.</p>
+            <summary>Where are documents and receipts stored?</summary>
+            <p>The academic deployment uses private storage in Supabase. Signed-in users access the documents linked to their accounts.</p>
           </details>
           <details class="faq-item" name="faq">
-            <summary>¿En qué dispositivos funciona?</summary>
-            <p>La app de campo funciona en teléfonos Android y el portal web en cualquier navegador, desde la computadora o el celular.</p>
+            <summary>Which devices are supported?</summary>
+            <p>The field app runs on Android phones. Buyers access the web portal from a desktop or mobile browser.</p>
           </details>
           <details class="faq-item" name="faq">
-            <summary>¿Cómo se cobra inmoNode?</summary>
-            <p>Con una suscripción según el número de agentes y el volumen de vouchers procesados con OCR. Te enviamos una cotización a tu medida y también ofrecemos un piloto gratuito.</p>
+            <summary>How would InmoNode be priced?</summary>
+            <p>The proposed subscription depends on the number of agents and receipt volume. This site does not charge or accept orders.</p>
           </details>
         </div>
       </div>
@@ -697,33 +720,28 @@
     <section class="section section--dark section--sheet demo" id="demo" aria-labelledby="demo-title">
       <div class="container demo__layout">
         <div class="demo__copy reveal">
-          <span class="eyebrow">Demo gratuita</span>
-          <h2 id="demo-title">Deja el papel en tu próximo proyecto</h2>
-          <p class="lead">Agenda una demo gratuita y te mostramos cómo registrar una separación sin señal, de principio a fin.</p>
-          <ul class="check-list demo__perks" role="list">
-            <li>Piloto gratuito</li>
-            <li>Sin compromiso</li>
-          </ul>
+          <span class="eyebrow">Demonstration</span>
+          <h2 id="demo-title">Try the demo form</h2>
+          <p class="lead">Use a sample name and email. Your browser checks the format locally.</p>
         </div>
 
         <div class="demo__card reveal">
-          <form class="demo-form" id="demo-form" novalidate>
+          <form class="demo-form" id="demo-form" aria-describedby="demo-note" autocomplete="off" hidden novalidate>
             <div class="field">
-              <label class="field__label" for="demo-name">Nombre</label>
-              <input class="field__input" id="demo-name" name="name" type="text" autocomplete="name" required aria-describedby="demo-name-error">
+              <label class="field__label" for="demo-name">Name</label>
+              <input class="field__input" id="demo-name" name="name" type="text" required aria-describedby="demo-name-error" data-error="Enter a sample name.">
               <p class="field__error" id="demo-name-error"></p>
             </div>
             <div class="field">
-              <label class="field__label" for="demo-email">Correo</label>
-              <input class="field__input" id="demo-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="demo-email-error">
+              <label class="field__label" for="demo-email">Email</label>
+              <input class="field__input" id="demo-email" name="email" type="email" inputmode="email" required aria-describedby="demo-email-error" data-error="Enter a valid sample email address.">
               <p class="field__error" id="demo-email-error"></p>
             </div>
-            <button class="btn btn--primary btn--lg demo-form__submit" type="submit">Solicitar mi demo</button>
-            <p class="demo-form__note">Al enviar aceptas nuestra <a href="privacidad.html">Política de privacidad</a>. Solo usaremos tus datos para coordinar la demo.</p>
+            <button class="btn btn--primary btn--lg demo-form__submit" type="submit">Validate sample details</button>
           </form>
-
-          <!-- El mensaje de éxito se inserta aquí al enviar -->
-          <div class="demo-success" aria-live="polite"></div>
+          <p class="demo-form__note" id="demo-note">The demo does not send or store sample details. <a href="privacy.html">Privacy policy</a>.</p>
+          <noscript><p>Enable JavaScript to use the demo form.</p></noscript>
+          <div class="demo-success" role="status" data-message="Your sample details are valid. No request was sent."></div>
         </div>
       </div>
     </section>
@@ -732,7 +750,7 @@
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <div class="site-footer__brand">
-        <a class="logo" href="#inicio" aria-label="inmoNode, ir al inicio">
+        <a class="logo" href="#inicio" aria-label="InmoNode home">
           <svg class="logo__mark" viewBox="0 0 48 48" aria-hidden="true">
             <path d="M4 32 24 22l20 10-20 10z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
             <path d="M10 32 24 25l6.2 3.1-14 7z" fill="#4cc46a"/>
@@ -742,24 +760,25 @@
           </svg>
           <span class="logo__text">Inmo<span class="logo__accent">Node</span></span>
         </a>
-        <p class="site-footer__tagline">Venta de lotes sin papel, aunque no haya señal.</p>
+        <p class="site-footer__tagline">Manage land sales in the field, even offline.</p>
       </div>
 
-      <nav class="site-footer__nav" aria-label="Pie de página">
+      <nav class="site-footer__nav" aria-label="Footer navigation">
         <ul class="site-footer__links" role="list">
-          <li><a href="#solucion">Solución</a></li>
-          <li><a href="#como-funciona">Cómo funciona</a></li>
-          <li><a href="#compradores">Compradores</a></li>
-          <li><a href="#planes">Planes</a></li>
-          <li><a href="#equipo">Equipo</a></li>
+          <li><a href="#solucion">Features</a></li>
+          <li><a href="#como-funciona">How it works</a></li>
+          <li><a href="#compradores">Buyers</a></li>
+          <li><a href="#planes">Plans</a></li>
+          <li><a href="#equipo">Team</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </nav>
 
       <div class="site-footer__bottom">
-        <p>NovaCorp · Proyecto académico UPC · 2026</p>
-        <a class="site-footer__report" href="https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Project-Report" target="_blank" rel="noopener">Reporte del proyecto en GitHub</a>
-        <a class="site-footer__report" href="privacidad.html">Política de privacidad</a>
+        <p>NovaCorp · UPC academic project · 2026</p>
+        <a class="site-footer__report" href="https://github.com/1ACC0238-2620-13981-NovaCorp-InmoNode/InmoNode-Project-Report" target="_blank" rel="noopener">Project report on GitHub</a>
+        <a class="site-footer__report" href="privacy.html">Privacy policy</a>
+        <a class="site-footer__report" href="terms.html">Terms and conditions</a>
         <p>© <span data-year>2026</span> NovaCorp</p>
       </div>
     </div>
@@ -767,7 +786,7 @@
 
   <!-- CTA fijo en móvil: aparece al salir del hero -->
   <div class="sticky-cta">
-    <a class="btn btn--primary btn--lg sticky-cta__btn" href="#demo">Solicitar demo gratuita</a>
+    <a class="btn btn--primary btn--lg sticky-cta__btn" href="#demo">View demo</a>
   </div>
 </body>
 </html>
