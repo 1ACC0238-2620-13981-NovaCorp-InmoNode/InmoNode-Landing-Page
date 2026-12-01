@@ -18,25 +18,29 @@ Algunas funciones necesitan servirla por HTTP en lugar de abrir `index.html` dir
 1. **Inicio:** propuesta de valor, plano de lotes animado y mockup de la app.
 2. **Cifras:** lo que hace inmoNode y sus metas.
 3. **El problema:** cómo se venden lotes hoy con papel y sin señal.
-4. **La solución:** modo offline, OCR de vouchers, sincronización y repositorio digital.
+4. **La solución:** modo offline, OCR de vouchers, sincronización, repositorio digital y video About-the-Product.
 5. **Cómo funciona:** los 3 pasos, del terreno a la oficina.
 6. **Para quién:** agentes inmobiliarios y compradores.
 7. **Por qué inmoNode:** comparativa con un CRM tradicional.
 8. **Lo que escuchamos:** hallazgos de las entrevistas.
-9. **Planes:** Inicial, Profesional, Empresa y piloto gratuito.
-10. **Equipo:** integrantes de NovaCorp.
+9. **Planes:** propuesta de suscripción y piloto académico.
+10. **Equipo:** integrantes de NovaCorp y video About-the-Team.
 11. **Preguntas frecuentes.**
-12. **Solicitar demo:** formulario con validación (sin backend: no envía datos).
+12. **Demostración:** formulario para validar datos ficticios en el navegador, sin enviar ni guardar esos datos.
 
-Además: `privacidad.html` con la política de privacidad del formulario.
+El sitio abre en inglés (`en-US`) y cada página enlaza a su versión en español latinoamericano (`es-419`). El pie incluye la política de privacidad y los términos de uso. Los videos se cargan al elegir reproducirlos y también tienen un enlace directo a YouTube.
 
 ## Estructura
 
 ```
-index.html          Página principal
-privacidad.html     Política de privacidad
-css/styles.css      Estilos
-js/main.js          Interacciones (menú, animaciones, formulario, CTA móvil)
+index.html          Página principal en inglés
+es.html             Página principal en español
+privacy.html        Política de privacidad en inglés
+privacidad.html     Política de privacidad en español
+terms.html          Términos y condiciones en inglés
+terminos.html       Términos y condiciones en español
+css/styles.css      Estilos compartidos
+js/main.js          Interacciones compartidas
 assets/             Favicon e imagen para redes sociales (og-image.png)
 assets/img/team/    Fotos del equipo
 ```

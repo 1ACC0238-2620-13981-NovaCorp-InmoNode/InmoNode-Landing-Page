@@ -7,13 +7,20 @@
   const nav = document.getElementById("site-nav");
   const progress = document.querySelector(".scroll-progress");
   const desktop = window.matchMedia("(min-width: 1024px)");
+  const skipLink = document.querySelector(".skip-link");
+  const main = document.querySelector("main");
+  const footer = document.querySelector(".site-footer");
+  const stickyCta = document.querySelector(".sticky-cta");
+  const coveredOnMobile = [skipLink, main, footer, stickyCta].filter(Boolean);
 
   /* ---------- Menú móvil ---------- */
   const setMenu = (open) => {
     header.classList.toggle("menu-open", open);
     document.body.classList.toggle("menu-locked", open);
     toggle.setAttribute("aria-expanded", String(open));
-    toggle.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    toggle.setAttribute("aria-label", open ? toggle.dataset.closeLabel : toggle.dataset.openLabel);
+    coveredOnMobile.forEach((element) => { element.inert = open; });
+    if (open) nav.querySelector("a").focus();
   };
 
   toggle.addEventListener("click", () => {
@@ -34,9 +41,7 @@
   });
 
   // Cerrar si se pasa a escritorio
-  desktop.addEventListener("change", (event) => {
-    if (event.matches) setMenu(false);
-  });
+  desktop.addEventListener("change", () => setMenu(false));
 
   /* ---------- Header sólido y barra de progreso ---------- */
   // Sobre el hero oscuro el header es transparente; si no hay hero, siempre sólido.
@@ -127,27 +132,6 @@
       el("circle", { cx, cy, r: 26, class: "map-ring map-ring--delay" }),
       el("circle", { cx, cy, r: 5, class: "map-dot" })
     );
-
-    // Lotes que se "encienden" (separaciones en vivo) mientras el hero está visible
-    let litTimer = null;
-    const lightUp = () => {
-      const lot = lots[Math.floor(Math.random() * lots.length)];
-      if (lot === target || lot.classList.contains("is-lit")) return;
-      lot.classList.add("is-lit");
-      setTimeout(() => lot.classList.remove("is-lit"), 2200);
-    };
-
-    const startLights = () => {
-      if (!litTimer && !reduceMotion.matches) litTimer = setInterval(lightUp, 450);
-    };
-    const stopLights = () => {
-      clearInterval(litTimer);
-      litTimer = null;
-    };
-
-    new IntersectionObserver(([entry]) => {
-      entry.isIntersecting ? startLights() : stopLights();
-    }).observe(hero);
 
     // Parallax: el plano sigue al mouse y se desplaza más lento que el scroll
     let mouseX = 0, mouseY = 0, currentX = 0, currentY = 0, frame = null;
@@ -250,24 +234,35 @@
     });
   }
 
+  /* ---------- Videos ---------- */
+  document.querySelectorAll("[data-video-id]").forEach((player) => {
+    const button = player.querySelector("button");
+    button.addEventListener("click", () => {
+      const frame = document.createElement("iframe");
+      frame.src = `https://www.youtube-nocookie.com/embed/${player.dataset.videoId}?autoplay=1`;
+      frame.title = player.dataset.videoTitle;
+      frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      frame.referrerPolicy = "strict-origin-when-cross-origin";
+      frame.allowFullscreen = true;
+      player.replaceChildren(frame);
+      frame.focus();
+    }, { once: true });
+    button.hidden = false;
+  });
+
   /* ---------- Formulario de demo ---------- */
-  // Sin backend: valida en el navegador y muestra el mensaje de éxito sin enviar datos.
   const form = document.getElementById("demo-form");
 
   if (form) {
     const success = document.querySelector(".demo-success");
     const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-    const rules = {
-      name: { test: (value) => value.length > 0, message: "Ingresa tu nombre" },
-      email: { test: (value) => EMAIL.test(value), message: "Ingresa un correo válido" },
-    };
+    const rules = { name: (value) => value.length > 0, email: (value) => EMAIL.test(value) };
 
     const validate = (input) => {
-      const rule = rules[input.name];
-      const valid = rule.test(input.value.trim());
+      const valid = rules[input.name](input.value.trim());
       input.setAttribute("aria-invalid", String(!valid));
-      document.getElementById(input.getAttribute("aria-describedby")).textContent = valid ? "" : rule.message;
+      document.getElementById(input.getAttribute("aria-describedby")).textContent = valid ? "" : input.dataset.error;
       return valid;
     };
 
@@ -292,16 +287,17 @@
         return;
       }
 
-      const name = form.elements.name.value.trim().split(/\s+/)[0];
       const message = document.createElement("p");
       message.className = "demo-success__text";
       message.tabIndex = -1;
-      message.textContent = `¡Listo, ${name}! Te escribiremos pronto para coordinar tu demo.`;
+      message.textContent = success.dataset.message;
 
+      form.reset();
       form.hidden = true;
       success.replaceChildren(message);
       message.focus();
     });
+    form.hidden = false;
   }
 
   /* ---------- Footer: año actual ---------- */
@@ -311,8 +307,7 @@
 
   /* ---------- CTA fijo en móvil ---------- */
   // Se muestra fuera del hero y se oculta sobre la sección de demo y el footer.
-  const stickyCta = document.querySelector(".sticky-cta");
-  const hideOver = [hero, document.getElementById("demo"), document.querySelector(".site-footer")].filter(Boolean);
+  const hideOver = [hero, document.getElementById("demo"), footer].filter(Boolean);
 
   if (stickyCta && hideOver.length && "IntersectionObserver" in window) {
     const onScreen = new Set();
